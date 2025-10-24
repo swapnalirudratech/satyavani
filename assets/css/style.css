@@ -1,0 +1,50 @@
+.fadeLeft {
+    transform: translateX(-30px);
+    opacity: 0;
+    transition: 1s ease;
+  }
+  .fadeInLeft { /* Changed from section__paragraph--visible to section_paragraph--visible */
+      transform: translateY(0);
+      opacity: 1;
+  }
+  .fadeRight {
+    margin: 1rem 0;
+    transform: translateX(30px);
+    opacity: 0;
+    transition: 2s ease;
+  }
+  .fadeDown{
+    transform: translateY(-30px);
+    opacity: 0;
+    transition: 1s ease;
+
+  }
+  .Slidedown { /* Changed from section__paragraph--visible to section_paragraph--visible */
+    transform: translateY(0);
+    
+    opacity: 1;
+  }
+  .fadeInRight { /* Changed from section__paragraph--visible to section_paragraph--visible */
+      transform: translateY(0);
+      opacity: 1;
+  }
+  .fadeIn {
+    margin: 1rem 0;
+    transform: translateX(0);
+    opacity: 0;
+    transition: 1s ease;
+  }
+  .fadeInc { /* Changed from section__paragraph--visible to section_paragraph--visible */
+      transform: translateY(0);
+      opacity: 1;
+  }
+  .section_paragraph {
+    margin: 1rem 0;
+    transform: translateY(30px);
+    opacity: 0;
+    transition: 2s ease;
+}
+  .section_paragraph--visible { /* Changed from section__paragraph--visible to section_paragraph--visible */
+    transform: translateY(0);
+    opacity: 1;
+  }
